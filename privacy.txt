@@ -1,0 +1,49 @@
+WORLD LAUGH — PRIVACY NOTICE
+Version 2026-12-06.3
+Current scope: technical prototype. External beta testing has not opened.
+
+Publisher and contact
+Arne Nysæther (World Laugh)
+Privacy and support: arne.nyse@gmail.com
+
+What World Laugh does
+World Laugh estimates nearby laughter during listening sessions you start. Optional personal analysis compares sound with your own calibrated voice/laughter references and estimates laughter following your speech. Your laughs and Inspired laughs are experimental and can be wrong. Inspired laughs does not prove who caused laughter. Nearby laughs can include other people, TV and speakers. The app is not a medical or identity-authentication service and does not use HealthKit.
+
+Microphone and people nearby
+When listening is active, the microphone captures sound within range, including other people's speech and laughter. Processing takes place even when no recording is saved. Use the prototype only with informed, consenting adults in controlled surroundings. Explain the optional personal comparison to everyone taking part, obtain their agreement before starting, and stop if someone declines or enters who has not agreed. Do not use it for covert monitoring, workplace surveillance, or in public or sensitive settings. Only calibrate your own voice and laughter. Never label another person's sound as That was me.
+
+Local audio processing
+Audio is processed in bounded working memory. The app does not create permanent audio recordings or transcriptions and does not upload audio, reference vectors or session history. There is no app account, backend, advertising/analytics SDK or external inference API. Models are included in the app. Short pre/post-roll audio and temporary candidate vectors help analysis; they are not saved as audio files. Other people's sound may be compared temporarily with your reference, but the app does not intentionally create permanent biometric profiles of them.
+
+Optional biometric profiles
+The speech and laughter references contain biometric information and are not anonymous. Calibration requires the separate on-screen agreement and iOS microphone permission. Personal analysis is optional; ordinary nearby counting does not require a profile. The app stores approved reference vectors in non-synchronizing, device-only iOS Keychain records protected while the phone is locked. The original profile and multi-reference laughter bank are separate records. Only approved calibration examples and examples you explicitly identify as That was me are added; uncertain estimates do not automatically train the profile. The recent That was me candidate expires after at most 30 seconds and is cleared on expiry, stop, background or interruption. A wrong confirmation can contaminate the profile.
+
+Personal matching runs in the foreground only and gives priority to the ordinary detector under load. No biometric analysis runs in the background. Turning personal analysis off stops its use but does not erase the saved references; use the deletion control to erase them.
+
+Sessions, history and diagnostics
+Local data includes session dates, actual measured time, counts, estimated durations, settings, interruptions and sampled battery/thermal state. Some experimental personal estimates are session-only diagnostic counters rather than saved history. A bounded log contains technical timestamps, levels, scores and rejection reasons, not audio, transcriptions or reference vectors, and retains at most 128 entries. Session/statistics and diagnostic files use iOS data protection and are excluded from app backup. Preferences use UserDefaults, whose backup behavior is controlled by iOS. Reference Keychain records do not synchronize to iCloud. Saved sessions and preferences remain until you remove them or uninstall, subject to iOS behavior and recovery of an unfinished session. A crash can lose the unsaved tail of a session.
+
+Background listening and interruptions
+A user-started ordinary session can continue with a locked screen or another app open until it expires or is stopped. iOS shows its microphone indicator; World Laugh shows actual listening, paused or off status. Calls, Siri, audio route changes, permissions, system limits, thermal/battery pressure or force-quit can interrupt capture. Resumption is attempted only when the original session remains active and iOS permits it; it is not guaranteed. Not every device/call-app/route combination has been physically validated.
+
+Stopping and deleting
+Stop & save session ends ordinary listening. Turn off Personal analysis in Profile to stop optional matching. To erase biometric references, stop all listening, open Profile → Settings → Manage/delete biometric profiles, then use Voice lab's Delete voice profile action and confirm. This deletes both the original reference and the separate laughter bank; saved historical counts are separate. Delete saved sessions in Profile's session history. You can revoke microphone access in iOS Settings.
+
+Keychain references may survive uninstalling. Delete the profiles inside the app before uninstalling if you want them erased. The publisher cannot recover, inspect or remotely erase your local profile/history because there is no server copy. Uninstalling removes app-container statistics/diagnostics, but is not a guaranteed way to erase Keychain data. App updates do not intentionally replace your history or calibration.
+
+TestFlight and voluntary support
+If the app is distributed through TestFlight, Apple provides the publisher with installation, usage and crash information under TestFlight's terms. Optional screenshots/feedback may include personal information. These Apple services are separate from the app's local analysis. Read https://www.apple.com/legal/privacy/data/en/test-flight/ and https://www.apple.com/legal/internet-services/itunes/testflight/. Do not send recordings, reference profiles, other people's information or sensitive screenshots. The publisher does not ask for or use your biometric references for server-side training.
+
+Arne Nysæther is responsible for handling publisher-held beta reports and support correspondence. They are used to answer requests, investigate defects and run agreed tests, not for advertising, sale or model training. The intended basis for this limited administration/support is the legitimate interest in supporting voluntary prototype testers and fixing defects, subject to necessity and the individual's rights; this is not a basis for processing biometric profiles. Do not include special-category data in support requests. Publisher-held support and downloaded beta reports are deleted within 90 days after the issue closes or beta access ends, whichever occurs later, unless a particular legal obligation or legal claim requires longer retention. Apple and the email provider control their own copies and retention under their terms. The publisher's email uses Google's service; its processing/transfers are governed by that service's applicable terms. No app sound or biometric database is sent to that email service by the app.
+
+Your rights
+You can stop listening, decline optional personal analysis, withdraw that choice, and delete local references. Where data-protection law applies, you may request access, correction, erasure, restriction or portability, object to legitimate-interest processing, and withdraw consent without affecting earlier lawful processing. Contact the publisher about publisher-held data; do not send a recording or reference vector to exercise a right. Local-only data is managed on your phone. You may complain to Datatilsynet (https://www.datatilsynet.no/) or the competent supervisory authority. No decision with legal or similarly significant effects is made by these estimates.
+
+Beta status and lawful use
+This notice describes the prototype's actual handling and controls. External beta distribution has not been enabled. Its lawful basis, including the application of GDPR articles 6/9 and Norway's biometric rules to local Owner-versus-Other comparison, must be settled before external participants use that feature. iOS permission or a published notice does not by itself establish that legal basis. The notice will be updated with the agreed external-beta scope before testing opens. It does not assert that Apple's future review resolves legal requirements.
+
+This website and links
+This documentation site has no cookies, scripts, forms, advertising, tracking pixels, external fonts or embedded media. The hosting provider GitHub receives normal HTTP requests, including IP addresses; see https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement. Following a source/license link opens that site's services and privacy practices. The separate label-data download contains only public model class names and attribution, not your statistics or sound.
+
+Updates and questions
+Changes are versioned on this page. Contact arne.nyse@gmail.com with privacy or support questions. Do not attach recordings or biometric profiles. The purpose of this publication is transparent documentation of the prototype; external testing remains gated as described above.
